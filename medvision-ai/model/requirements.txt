@@ -1,0 +1,9 @@
+# Training environment dependencies.
+# (The backend uses tensorflow-cpu for inference; training benefits from
+#  GPU-enabled tensorflow if available on your machine.)
+
+tensorflow==2.16.1
+pandas==2.2.2
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+scikit-learn==1.5.0

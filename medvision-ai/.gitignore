@@ -1,0 +1,38 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+*.log
+
+# ---------- Models / Data ----------
+*.h5
+*.keras
+*.pb
+*.tflite
+dataset/images/
+dataset/*.csv
+model/output/
+
+# ---------- Backend runtime ----------
+backend/storage/uploads/*
+backend/storage/enhanced/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/enhanced/.gitkeep
+reports/*.pdf
+
+# ---------- Node / Frontend ----------
+node_modules/
+frontend/dist/
+frontend/.env
+.env
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.iml
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+  background-color: #f8fafc;
+}
+
+/* Simple zoom-on-hover utility for image comparison */
+.zoom-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.zoom-image {
+  transition: transform 0.3s ease;
+  transform-origin: center center;
+  width: 100%;
+  display: block;
+}
+
+.zoom-container:hover .zoom-image {
+  transform: scale(1.8);
+  cursor: zoom-out;
+}
